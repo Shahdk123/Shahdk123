@@ -1,0 +1,7 @@
+id,dialect,category,text,system,audio_path,status,seconds,duration_s,rtf,peak_gpu_mb,sample_rate
+sau_01,SAU,introduction,هلا والله! اليوم بنتعلم البرمجة بطريقة سهلة وممتعة.,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_01__lahgtna_omnivoice_2.wav,ok,3.274510317000022,10.12,0.32356821314229467,2215.79150390625,24000
+sau_01,SAU,introduction,هلا والله! اليوم بنتعلم البرمجة بطريقة سهلة وممتعة.,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_01__habibi_tts.wav,ok,21.55621647499993,8.618666666666666,2.5011080377861923,,24000
+sau_02,SAU,technical_terms,الـ variable يخزن قيمة، وتقدر تغيرها بعدين.,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_02__lahgtna_omnivoice_2.wav,ok,3.463174317999801,7.64,0.45329506780102113,2215.79150390625,24000
+sau_02,SAU,technical_terms,الـ variable يخزن قيمة، وتقدر تغيرها بعدين.,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_02__habibi_tts.wav,ok,20.534713001000455,6.581333333333333,3.120144803636617,,24000
+sau_03,SAU,code_switching,اكتب print وبعدها حط اسم المتغير بين الأقواس.,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_03__lahgtna_omnivoice_2.wav,ok,3.133038119000048,8.52,0.3677274787558742,2216.93505859375,24000
+sau_03,SAU,code_switching,اكتب print وبعدها حط اسم المتغير بين الأقواس.,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_03__habibi_tts.wav,ok,19.928572927999994,7.136,2.7926811838565015,,24000

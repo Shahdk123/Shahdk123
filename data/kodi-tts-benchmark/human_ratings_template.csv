@@ -1,0 +1,7 @@
+sample_id,dialect,system,audio_path,dialect_fidelity_1to5,pronunciation_1to5,naturalness_1to5,intelligibility_1to5,code_switching_1to5,comments
+sau_01,SAU,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_01__lahgtna_omnivoice_2.wav,,,,,,
+sau_01,SAU,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_01__habibi_tts.wav,,,,,,
+sau_02,SAU,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_02__lahgtna_omnivoice_2.wav,,,,,,
+sau_02,SAU,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_02__habibi_tts.wav,,,,,,
+sau_03,SAU,Lahgtna-OmniVoice-2,/content/kodi_tts_benchmark/audio/sau_03__lahgtna_omnivoice_2.wav,,,,,,
+sau_03,SAU,Habibi-TTS,/content/kodi_tts_benchmark/audio/sau_03__habibi_tts.wav,,,,,,

@@ -69,3 +69,8 @@
 
 
 
+
+
+## Kodi benchmark data
+
+Raw benchmark summaries, per-sample generation metrics, and the human-rating template are in `data/kodi-tts-benchmark/`. The current runtime comparison uses three Saudi Arabic prompts; human ratings have not yet been collected. See the Kodi section of `index.html` for the proposed next steps and their trade-offs.
